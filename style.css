@@ -1,0 +1,13 @@
+:root { color-scheme: light dark; --brand: #A06A00; }
+@media (prefers-color-scheme: dark) { :root { --brand: #FFC83D; } }
+body { margin: 0; font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif; }
+main { max-width: 680px; margin: 0 auto; padding: 32px 20px 64px; }
+h1 { font-size: 34px; margin: 0 0 4px; }
+.lead { font-size: 20px; color: var(--brand); margin: 0 0 32px; font-weight: 600; }
+h2 { margin-top: 40px; }
+section + section { border-top: 1px solid rgba(127,127,127,.3); margin-top: 48px; }
+.date { color: gray; font-size: 14px; }
+a { color: var(--brand); }
+dt { font-weight: 600; margin-top: 12px; }
+dd { margin: 4px 0 0; }
+code { font-size: 15px; }
